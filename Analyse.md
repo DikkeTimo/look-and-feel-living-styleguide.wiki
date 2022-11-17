@@ -9,3 +9,7 @@ Eerst hebben wij de taken een beetje verdeeld wie wat zou doen, zodat iedereen e
 Ik nam de verantwoordelijkheid over het kopje navigatie, waar ik uitleg hoe de navigatie is opgebouwd, welke kleuren je kunt gebruiken, hoe de mapjes eruit zien en wat er gebeurd tijdens het hoveren.
 
 
+***
+
+
+
